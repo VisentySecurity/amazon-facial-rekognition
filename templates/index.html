@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="video-section">
+                <div class="video-controls">
+                    <div class="camera-type-selector">
+                        <label>
+                            <input type="radio" name="cameraType" value="webcam" id="webcamRadio" checked>
+                            Webcam
+                        </label>
+                        <label>
+                            <input type="radio" name="cameraType" value="rtsp" id="rtspRadio">
+                            RTSP
+                        </label>
+                    </div>
+                    <div id="webcamControls" class="camera-controls">
+                        <div class="rtsp-input-group">
+                            <input type="number" id="webcamIndexInput" value="0" min="0" max="10" style="width: 60px;">
+                            <button id="connectWebcamBtn" class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div id="rtspControls" class="camera-controls" style="display: none;">
+                        <div class="rtsp-input-group">
+                            <input type="text" id="rtspUrlInput" placeholder="rtsp://..." value="">
+                            <button id="connectRTSPBtn" class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div id="cameraStatus" class="camera-status"></div>
+                </div>
+                <div class="video-container">
+                    <img src="{{ url_for('video_feed') }}" alt="Video Feed" id="videoFeed">
+                    <div id="status" class="status-indicator">
+                        <span id="statusText">Connecting...</span>
+                    </div>
+                </div>
+                
+                <!-- API Stats Panel -->
+                <div class="api-stats-panel">
+                    <div class="stats-row">
+                        <span class="stat-label">AWS Calls:</span>
+                        <span id="totalCalls" class="stat-value">0</span>
+                        <span class="stat-label">| Search:</span>
+                        <span id="searchCalls" class="stat-value">0</span>
+                        <span class="stat-label">| Index:</span>
+                        <span id="indexCalls" class="stat-value">0</span>
+                        <span class="stat-label">| Rate:</span>
+                        <span id="callRate" class="stat-value">0/min</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="panel">
+                    <div class="panel-header">
+                        <span>Detected (<span id="detectedCount">0</span>)</span>
+                    </div>
+                    <div id="facesList" class="faces-list">
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <span>Registered (<span id="registeredCount">0</span>)</span>
+                        <button id="deleteAllBtn" class="btn btn-danger btn-small">Delete All</button>
+                    </div>
+                    <div id="registeredFaces" class="registered-list">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Name Input Modal -->
+    <div id="nameModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <input type="text" id="nameInput" placeholder="Enter name..." autofocus>
+            <div class="modal-buttons">
+                <button id="saveNameBtn" class="btn btn-primary">Save</button>
+                <button id="cancelNameBtn" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirm Delete Modal -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p>Delete all faces from AWS and local database?</p>
+            <div class="modal-buttons">
+                <button id="confirmDeleteBtn" class="btn btn-danger">Delete All</button>
+                <button id="cancelDeleteBtn" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Person Details Modal -->
+    <div id="personModal" class="modal">
+        <div class="modal-content modal-content-large">
+            <span class="close" id="personModalClose">&times;</span>
+            <div id="personModalBody">
+                <!-- populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

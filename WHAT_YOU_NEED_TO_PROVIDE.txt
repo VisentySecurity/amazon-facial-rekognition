@@ -1,0 +1,95 @@
+╔══════════════════════════════════════════════════════════════╗
+║     EXACTLY WHAT I NEED FROM YOU - AWS CREDENTIALS          ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ RTSP CAMERA: CONNECTED
+   Your camera stream is configured and ready!
+
+⏳ AWS CREDENTIALS: NEEDED
+   To enable face recognition, I need these 3 values:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. AWS ACCESS KEY ID
+   Format: AKIAIOSFODNN7EXAMPLE (starts with "AKIA")
+   
+   Where to get it:
+   → AWS Console → IAM → Users → Your User → Security Credentials
+   → Access Keys section → Create Access Key (if you don't have one)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. AWS SECRET ACCESS KEY
+   Format: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+   
+   Where to get it:
+   → Same place as Access Key ID
+   → Click "Show" next to Secret Access Key
+   → ⚠️ COPY IT IMMEDIATELY - you won't see it again!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. AWS REGION
+   Format: us-east-1 (or us-west-2, eu-west-1, etc.)
+   
+   Common regions:
+   • us-east-1 (N. Virginia) - Most common
+   • us-west-2 (Oregon)
+   • eu-west-1 (Ireland)
+   • ap-southeast-2 (Sydney)
+   
+   Where to find it:
+   → Top right corner of AWS Console
+   → Shows current region (e.g., "N. Virginia")
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 HOW TO PROVIDE IT TO ME:
+
+Just paste these 3 values in your next message, like:
+
+   AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+   AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+   AWS_REGION=us-east-1
+
+Or just tell me:
+   • Access Key: AKIA...
+   • Secret Key: wJalr...
+   • Region: us-east-1
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 DON'T HAVE AWS CREDENTIALS YET?
+
+Quick steps to create them:
+
+1. Go to: https://console.aws.amazon.com
+2. Search for "IAM" → Click "Users" → "Add users"
+3. Username: rekognition-user (or any name)
+4. Select: "Access key - Programmatic access"
+5. Attach policy: AmazonRekognitionFullAccess
+6. Create user → Copy both keys immediately!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ ONCE YOU PROVIDE THESE 3 VALUES:
+
+I will:
+1. Configure AWS credentials automatically
+2. Test the connection
+3. Set up face recognition collection
+4. Restart the server with full functionality
+5. Verify everything is working
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 CURRENT STATUS:
+
+✅ RTSP Camera: Connected (rtsp://...@10.104.4.179:554/live/ch0)
+✅ Server: Running on http://localhost:5001
+⏳ AWS: Waiting for credentials
+⏳ Face Recognition: Will work once AWS is configured
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+

@@ -1,0 +1,43 @@
+╔══════════════════════════════════════════════════════════════╗
+║     Amazon Facial Recognition - Quick Start Guide           ║
+╚══════════════════════════════════════════════════════════════╝
+
+STEP 1: Install Dependencies
+─────────────────────────────
+  ./setup.sh
+
+
+STEP 2: Configure AWS Credentials
+─────────────────────────────────
+  Option A: Use setup script
+    ./setup_aws.sh
+
+  Option B: Set manually
+    export AWS_ACCESS_KEY_ID=your_key
+    export AWS_SECRET_ACCESS_KEY=your_secret
+    export AWS_REGION=us-east-1
+
+
+STEP 3: Test AWS Connection
+────────────────────────────
+  source venv/bin/activate
+  python test_aws_connection.py
+
+
+STEP 4: Configure RTSP Camera (Optional)
+─────────────────────────────────────────
+  export RTSP_URL='rtsp://user:pass@ip:port/stream'
+
+
+STEP 5: Start Server
+───────────────────
+  ./start.sh
+
+  Then open: http://localhost:5000
+
+
+📚 For detailed help:
+  - AWS_SETUP.md - AWS credentials setup
+  - README.md - Full documentation
+  - QUICK_SETUP.md - Quick reference
+

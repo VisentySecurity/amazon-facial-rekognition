@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+server.log
+
+# AWS Credentials (should be in environment variables)
+.env
+*.pem
+*.key
+
+# Face images and uploads
+uploads/faces/*.jpg
+uploads/faces/*.jpeg
+uploads/faces/*.png
+!uploads/faces/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large)
+*.pt
+*.pth
+*.h5
+*.pb
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
